@@ -7,7 +7,6 @@ Adana'nın tarihi yapılarını, müzelerini, camilerini ve doğal güzellikleri
 Berna Yıldırım - 2024555091
 Elif Bayram - 2025555459
 Gizem Ağcabay - 2023556002
-Alperen Özcan - 2023555066
 
 ## Sitede neler var?
 
