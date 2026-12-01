@@ -2,6 +2,13 @@
 
 Adana'nın tarihi yapılarını, müzelerini, camilerini ve doğal güzelliklerini tanıtan bir web projesi. Proje HTML, CSS ve JavaScript kullanılarak ders kapsamında geliştirildi.
 
+## Proje de görevli öğrenciler
+
+Berna Yıldırım - 2024555091
+Elif Bayram - 2025555459
+Gizem Ağcabay - 2023556002
+Alperen Özcan - 2023555066
+
 ## Sitede neler var?
 
 - **Gezilecek Yerler:** Mekanlar *Tarihi Yapılar*, *Nehir ve Parklar* ve *Müzeler ve Camiler* başlıkları altında gruplandırılır.
@@ -28,14 +35,6 @@ adana-gezi-rehberi/
 └── js/
     └── script.js
 ```
-
-## Bilgisayarda çalıştırma
-
-1. Proje klasörünü VS Code'da aç.
-2. **Live Server** eklentisini kur.
-3. `index.html` dosyasına sağ tıkla ve **Open with Live Server** seç.
-
-Proje bir veritabanı veya backend gerektirmez. Mekan önerileri `localStorage` ile yalnızca kullanılan tarayıcıda ve aynı site adresinde saklanır. Dış bağlantılardaki fotoğrafların yüklenmesi için internet bağlantısı gerekir.
 
 ## Kaynaklar
 
