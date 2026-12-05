@@ -2,7 +2,7 @@
 
 Adana'nın tarihi yapılarını, müzelerini, camilerini ve doğal güzelliklerini tanıtan bir web projesi. Proje HTML, CSS ve JavaScript kullanılarak ders kapsamında geliştirildi.
 
-## Proje de görevli öğrenciler
+## Projede görevli öğrenciler
 
 Berna Yıldırım - 2024555091
 Elif Bayram - 2025555459
